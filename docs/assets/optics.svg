@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270" fill="none" stroke="#252522" stroke-width="1.3">
+  <defs>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 0V4" stroke-width="1.6"/>
+    </pattern>
+    <g id="ring">
+      <path d="M0-74H38a41 74 0 0 1 0 148H0" fill="#f7f6f0"/>
+      <path d="M0-74H38a41 74 0 0 1 0 148H0" fill="url(#hatch)"/>
+      <ellipse rx="41" ry="74" fill="#f7f6f0"/>
+      <ellipse rx="36" ry="67"/>
+      <ellipse rx="29" ry="55" fill="#252522"/>
+      <ellipse rx="22" ry="46" cx="6" stroke="#f7f6f0"/>
+    </g>
+  </defs>
+  <path d="M8 28h16m-8-8v16m377 204h16m-8-8v16M8 240h16m-8-8v16M393 28h16m-8-8v16"/>
+  <g transform="translate(206 136) rotate(-22)">
+    <path d="M-208 0H215M-125-74H163M-125 74H163" stroke-dasharray="4 6" opacity=".5"/>
+    <g transform="translate(162) skewY(27)">
+      <rect x="-28" y="-46" width="60" height="98" fill="#252522"/>
+      <rect x="-35" y="-48" width="60" height="98" fill="#f7f6f0"/>
+      <rect x="-26" y="-34" width="42" height="70" fill="#ed4923"/>
+      <path d="M-27-40H14M-27 42H14" stroke-width="5" stroke-dasharray="2 3"/>
+    </g>
+    <use href="#ring" x="34"/>
+    <g stroke="#da3917">
+      <ellipse cx="-29" rx="33" ry="64" fill="#ff5423" fill-opacity=".25"/>
+      <ellipse cx="-35" rx="33" ry="64"/>
+      <ellipse cx="-35" rx="27" ry="56" stroke-dasharray="2 3"/>
+    </g>
+    <use href="#ring" x="-141"/>
+    <path d="M-216 0H159" stroke="#eb431e" stroke-dasharray="9 4"/>
+    <circle cx="-141" r="4" fill="#ff5423" stroke="none"/>
+  </g>
+</svg>
