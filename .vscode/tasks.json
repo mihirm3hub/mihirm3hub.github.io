@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Portfolio preview",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "py" },
+      "args": ["-m", "http.server", "8000", "--bind", "127.0.0.1", "--directory", "docs"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Check portfolio links",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "py" },
+      "args": ["check.py"],
+      "problemMatcher": []
+    }
+  ]
+}

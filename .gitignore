@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+.env*
+private/
+__pycache__/
+*.zip
+/tasks/
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
+[Rr][Ee][Aa][Dd][Mm][Ee].[Mm][Dd]
