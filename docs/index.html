@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mihir Mainkar — Creative Technologist &amp; Software Engineer</title>
+  <meta name="description" content="UK-based creative technologist Mihir Mainkar builds real-time computer vision, WebAR and 3D reconstruction software. Explore selected projects and experience.">
+  <link rel="icon" href="assets/mm.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#work">Skip to work</a>
+<header>
+  <a class="brand" href="#top"><img width="38" height="30" alt="" src="assets/mm.svg">Mihir Mainkar</a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="cv.html">CV ↗</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+  <section class="hero" aria-label="Introduction">
+    <div>
+      <small><i></i> United Kingdom</small>
+      <h1>Creative Technologist<br><em>&amp;</em> Software Engineer</h1>
+      <p>I build software that turns camera feeds into interactive experiences, from mobile AR games to tools for 3D reconstruction.</p>
+    </div>
+    <figure>
+      <img src="assets/optics.svg" width="420" height="270" alt="Exploded technical drawing of a camera lens and sensor">
+      <figcaption>Fig. 01 &nbsp; / &nbsp; Optical assembly</figcaption>
+    </figure>
+  </section>
+
+  <section id="work">
+    <div class="bar"><h2>Selected work</h2><button hidden id="expand">Expand all +</button></div>
+    <details id="britannia">
+      <summary>
+        <b>01</b><img src="assets/vision.svg" alt="">
+        <span><strong>Britannia × Marvel</strong>Real-time biscuit recognition for a mobile WebAR game</span>
+        <small>PlayCanvas / ONNX / WebGL</small>
+      </summary>
+      <div class="case">
+        <h3>Keeping gameplay at 60 FPS</h3>
+        <p>Running a classifier alongside the game dropped rendering to 25–30 FPS. I downsampled camera frames on the GPU and moved MobileNetV2 inference to a Web Worker.</p>
+        <p>That let the game render at 60 FPS in testing while recognition ran at 6–8 FPS. I smoothed predictions across frames so a single uncertain reading wouldn’t trigger a game event.</p>
+        <a href="https://github.com/mihirm3hub/onnx-web-inference-pipeline">Inference pipeline ↗</a>
+        <a href="#britannia">Project link</a>
+      </div>
+    </details>
+    <details id="tabui">
+      <summary>
+        <b>02</b><img src="assets/map.svg" alt="">
+        <span><strong>Tabui</strong>Exploring nearby landmarks through a phone camera</span>
+        <small>A-Frame / TypeScript / VPS</small>
+      </summary>
+      <div class="case">
+        <h3>Finding a landmark on foot</h3>
+        <p>I combined camera pose and GPS data to place points of interest in the live camera view. A mini-map helped visitors orient themselves when a landmark was outside the frame.</p>
+        <p>Tapping a landmark opened a card with a photo, distance and description. Visitors could explore directly in their mobile browser.</p>
+        <a href="#tabui">Project link</a>
+      </div>
+    </details>
+    <details id="nbv">
+      <summary>
+        <b>03</b><img src="assets/scan.svg" alt="">
+        <span><strong>Next-Best-View</strong>Choosing the next camera position for a 3D scan</span>
+        <small>Python / Open3D / Unity</small>
+      </summary>
+      <div class="case">
+        <h3>Which angle reveals the most unseen surface?</h3>
+        <p>For my MSc dissertation, I evaluated candidate camera positions around an object and guided the next capture with an AR overlay. I used the Slime Mould Algorithm to search for useful viewpoints.</p>
+        <p>In one simulated soda-can test, ten views covered 92.6% of the sampled surface. That figure measures surface visibility.</p>
+        <a href="#nbv">Project link</a>
+      </div>
+    </details>
+  </section>
+  <section id="about" class="split">
+    <h2>About</h2>
+    <div><p>I’m Mihir Mainkar. I’ve built location-based AR at Vinz Global and virtual try-on experiences at CPH Live. At the University of Exeter, I founded the XR Society while studying for my MSc in Advanced Computer Science.</p>
+    <a href="cv.html">View my CV ↗</a></div>
+  </section>
+</main>
+<footer id="contact" class="split">
+  <h2>Contact</h2>
+  <div><a href="https://github.com/mihirm3hub">GitHub · @mihirm3hub ↗</a><a href="#top">Back to top ↑</a></div>
+</footer>
+</body>
+</html>
