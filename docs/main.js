@@ -8,7 +8,7 @@ function updateLabel() {
 }
 
 function revealProject() {
-  const project = projects.find(item => '#' + item.id === location.hash);
+  const project = document.getElementById(location.hash.slice(1))?.closest('#work details');
   if (!project) return;
   project.open = true;
   project.scrollIntoView();
@@ -19,7 +19,11 @@ button.addEventListener('click', () => {
   const open = !allOpen();
   projects.forEach(project => { project.open = open; });
 });
-projects.forEach(project => project.addEventListener('toggle', updateLabel));
+projects.forEach(project => project.addEventListener('toggle', () => {
+  if (!project.open) project.querySelectorAll('video').forEach(video => video.pause());
+  updateLabel();
+}));
 window.addEventListener('hashchange', revealProject);
+window.addEventListener('pageshow', revealProject);
 revealProject();
 updateLabel();

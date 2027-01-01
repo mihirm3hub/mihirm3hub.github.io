@@ -3,83 +3,335 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mihir Mainkar — Creative Technologist &amp; Software Engineer</title>
-  <meta name="description" content="UK-based creative technologist Mihir Mainkar builds real-time computer vision, WebAR and 3D reconstruction software. Explore selected projects and experience.">
+  <title>Mihir Mainkar — Creative Technologist</title>
+  <meta name="description" content="Manchester-based creative technologist Mihir Mainkar builds interactive prototypes, WebAR games and immersive experiences with AI, computer vision and real-time 3D.">
   <link rel="icon" href="assets/mm.svg">
+  <script src="theme.js"></script>
   <link rel="stylesheet" href="style.css">
   <script defer src="main.js"></script>
+  <script defer src="model.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#work">Skip to work</a>
 <header>
   <a class="brand" href="#top"><img width="38" height="30" alt="" src="assets/mm.svg">Mihir Mainkar</a>
-  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="cv.html">CV ↗</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main">
+    <a href="#work">Work</a><a href="#about">About</a><a href="cv.html">CV ↗</a><a href="#contact">Contact</a>
+    <button hidden type="button" id="theme" aria-label="Dark mode" aria-pressed="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <path class="moon" d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/>
+        <g class="sun">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+        </g>
+      </svg>
+    </button>
+  </nav>
 </header>
 <main>
-  <section class="hero" aria-label="Introduction">
+  <section id="about" class="hero" aria-label="About Mihir Mainkar">
     <div>
-      <small><i></i> United Kingdom</small>
-      <h1>Creative Technologist<br><em>&amp;</em> Software Engineer</h1>
-      <p>I build software that turns camera feeds into interactive experiences, from mobile AR games to tools for 3D reconstruction.</p>
+      <small><i></i> Manchester, UK</small>
+      <h1>Creative Technologist</h1>
+      <p>I’m Mihir Mainkar, a Creative Technologist based in the UK, building interactive experiences across AI, augmented reality, computer vision and real-time 3D.</p>
+      <p>I’m currently evaluating generative AI at Mercor and freelancing as a Creative Technologist. My work includes AI-powered games for <a href="#jim-jam-marvel">Britannia × Marvel</a>, interactive campaigns for <a href="#youtube-superfan">YouTube</a>, <a href="#pepsi-ydmm">Pepsi</a> and <a href="#nestle-lactogo">Nestlé</a>, and Britannia’s Kyoorius-winning <a href="#britannia-1947"><cite>1947% More History</cite></a>. Previously, I led AR development at CPH Live for Novo Nordisk and the Tour de France, and built <a href="#tabui">spatial computing applications</a> at Vinz Global.</p>
+      <p>I hold an MSc in Advanced Computer Science from the University of Exeter, where I founded the XR Society. I also won Niantic’s 8th Wall Modules Challenge for <a href="#mirai">MIRAI</a>.</p>
+      <p>Outside work, I explore retro-futurism, pixel art and robotics.</p>
+      <div class="cv-links">
+        <a href="cv.html">View my CV <span aria-hidden="true">↗</span></a>
+        <a href="assets/mihir-mainkar-cv.pdf" download>Download CV (PDF) <span aria-hidden="true">↓</span></a>
+      </div>
     </div>
     <figure>
-      <img src="assets/optics.svg" width="420" height="270" alt="Exploded technical drawing of a camera lens and sensor">
-      <figcaption>Fig. 01 &nbsp; / &nbsp; Optical assembly</figcaption>
+      <pre id="model" data-src="assets/untitled.glb" aria-hidden="true">
+
+
+                                        :.-
+                                      -:--..#:+=
+                                  :-#*-:#::+***-*@*
+                                  ...*.+.:-#:-+-+++%=%%
+                                .#.:.+=.::::+--+=+==%%%#@
+                                ::.-:.:::::-*+%*-*%#@##**@
+                              *:.--:-:-+-+**++=*%==##+#++#@
+                             ++-----+%@#::###+#***+-*@%@#@#
+                             -+++:**#:####:---++**++*=%@@@*#
+                             :+-:++#-::::::---++*%-=-=@@##%#
+                             -+:-%++::-:---+*+*=*@#@@#%####@
+                             ----+*+:-*%*--+@##-**=@%#@##%#%
+                             :%***#**-=-.-:+=*-:-+%##@@@=%=%
+                             =*#@*#*--+::-.+=%+++*%##===###=
+                              *-*@*%+-:::+.-+#*+*=%###%=*+=%
+                               #:=@#=*+--+:+%#=**=@####-*+*@
+                               +@%+%*=+++-+-+**===%###*+%+%@
+                                @##+=-=*+**-++#*=%@##### *=#
+                                 =**=-#=++--:++==#####   =%
+                                   *:###%*+-+*=@######
+                                    **==--*%##########
+                                     ::.----*=%%@@#####
+                                  =:::..::---+*==@@####%=
+                                :-------..:---+*=%@@@##@*++*
+                             --::---+++-:::::-+**=%%%%%=*++++++=@
+                           :...:-----+----::::--++++***=**++++**=%#
+                          :....-----------------++++++**********==%
+                         ::..:-------:-:--------++++++++++***=*=%=%@
+                        -::.:---+--::::::-#---+++++++++++++**==%%@@@#
+                        ::..:-++*+-::::::#---++++#+++#+++++**=%@##@@@
+                       +:.::-++**=::::::#:--++++****+++#++++**=###%@@#
+                       :..::-+**@@-:::..::--+++******+++++++**=@#==%%#
+                      -:.::--+*=#--::#...::-++++*==**+----++++**@+*%%@#
+                     +:..-:-+**=#---::...:--+#+==%%=*++----+++++*=*=%@#-
+                     *::::++=++=#+--::.:.:-++ *=@@%==+++----+++++*#:-@@#
+                      *+*%=-****-%+---:-:+++*=%%##%==**+---++**=%*#**#@#
+                         ###%%@*%+=+*++++*%===@###@==***++++*===%#=@@#
+                            #@%%@+%%*=*===%%%@####===**=*=%%%%@####
+                              @==@+%*++@@@######===*#*-=%@@@######
+                              ===*-++-++*%+#@:=--:++-:=#+%@@###=@
+                               *%@@-+--..:-+--++-+*=--@##@%@##@#
+                                ####+=:-:--.+*+++*#@####+--%@@##
+                                      ::......::::--+++****#
+                                   -::::::.=:::-+-++++**==%@##
+                                   +---::::#----#++**#==%%@@##
+                                   @@%%%%%%#%%@@#@############
+                                       @%%%%%%%@@@########
+                                        :.....:::--++*=%@#
+                                      -:::::::::-----+++***
+                                 -::::::::::::::%-----+++++***==
+                                +---::::::.:-@--@++#**-*==*%@@###
+                                *+----::-:#--#-+#+*#**#==@%@@####
+                                 ################################
+
+</pre>
+      <figcaption>Fig. 01 &nbsp; / &nbsp; Medusa in ASCII</figcaption>
     </figure>
   </section>
 
   <section id="work">
     <div class="bar"><h2>Selected work</h2><button hidden id="expand">Expand all +</button></div>
-    <details id="britannia">
+    <details id="jim-jam-marvel">
       <summary>
-        <b>01</b><img src="assets/vision.svg" alt="">
-        <span><strong>Britannia × Marvel</strong>Real-time biscuit recognition for a mobile WebAR game</span>
-        <small>PlayCanvas / ONNX / WebGL</small>
+        <b>01</b><img src="assets/vision.svg" alt="" width="112" height="72" loading="lazy">
+        <span id="britannia"><strong>Britannia Jim Jam × Marvel</strong>Players chose a superhero and moved in front of their phone camera to dodge obstacles.</span>
+        <small>WebAR / Gaming / Computer vision</small>
       </summary>
       <div class="case">
-        <h3>Keeping gameplay at 60 FPS</h3>
-        <p>Running a classifier alongside the game dropped rendering to 25–30 FPS. I downsampled camera frames on the GPU and moved MobileNetV2 inference to a Web Worker.</p>
-        <p>That let the game render at 60 FPS in testing while recognition ran at 6–8 FPS. I smoothed predictions across frames so a single uncertain reading wouldn’t trigger a game event.</p>
-        <a href="https://github.com/mihirm3hub/onnx-web-inference-pipeline">Inference pipeline ↗</a>
-        <a href="#britannia">Project link</a>
+        <h3>Overview</h3>
+        <p>Jim Jam packs opened a game with five face-tracked superhero headpieces. Players scored points for dodging obstacles and compared scores on leaderboards.</p>
+        <h3>My contribution</h3>
+        <p class="role">AR &amp; AI Developer</p>
+        <ul>
+          <li>I built the PlayCanvas game from camera setup to scoring and replay, using supplied Figma designs and artwork.</li>
+          <li>I trained MobileNetV2 to recognise the biscuit and integrated it with ONNX Runtime Web.</li>
+          <li>I connected campaign APIs and tracked starts, completions, retries and calls to action with Google Tag Manager.</li>
+        </ul>
+        <h3>Technical implementation</h3>
+        <p>I downsampled camera frames to 224 × 224 in WebGL and ran FP16 ONNX inference in a Web Worker. I smoothed predictions and required agreement across frames so a single false positive couldn’t start play.</p>
+        <h3>Results</h3>
+        <p>In testing, rendering recovered from 25–30 FPS during inference to about 60 FPS. The classifier ran separately at 6–8 inferences per second.</p>
+        <h3>Links</h3>
+        <a href="https://web-dimension.com/our-work/britannia-jim-jam-marvel-ar-ai-experience/">Campaign case study ↗</a>
+        <a href="https://github.com/mihirm3hub/onnx-web-inference-pipeline">View inference code ↗</a>
+        <a href="#jim-jam-marvel" aria-label="Project link for Britannia Jim Jam × Marvel">Project link</a>
       </div>
     </details>
-    <details id="tabui">
+    <details id="britannia-1947">
       <summary>
-        <b>02</b><img src="assets/map.svg" alt="">
-        <span><strong>Tabui</strong>Exploring nearby landmarks through a phone camera</span>
-        <small>A-Frame / TypeScript / VPS</small>
+        <b>02</b>
+        <span><strong>Britannia 1947% More History</strong>People scanned a pack to hear India’s freedom fighters tell their own stories.</span>
+        <small>2023 · Connected packaging / Immersive storytelling<span class="award">Blue Elephant · 2024</span></small>
       </summary>
       <div class="case">
-        <h3>Finding a landmark on foot</h3>
-        <p>I combined camera pose and GPS data to place points of interest in the live camera view. A mini-map helped visitors orient themselves when a landmark was outside the frame.</p>
-        <p>Tapping a landmark opened a card with a photo, distance and description. Visitors could explore directly in their mobile browser.</p>
-        <a href="#tabui">Project link</a>
+        <h3>Overview</h3>
+        <p>For Independence Day in 2023, Britannia turned familiar biscuit and bread packs into a way to explore India’s independence movement. Five freedom fighters narrated their memories.</p>
+        <h3>My contribution</h3>
+        <p class="role">AR Developer</p>
+        <ul>
+          <li>I built the mobile AR flow that took viewers from a pack scan to a first-hand account on their phone.</li>
+        </ul>
+        <h3>Results</h3>
+        <p>The campaign covered 250 Britannia product variants (SKUs).</p>
+        <h3>Recognition</h3>
+        <div class="recognition">
+          <a href="https://kyooriuscreative2025.awardsengine.com/?action=ows%3Aentries.details&amp;e=149598&amp;project_year=2024">Kyoorius Creative Awards 2024 ↗</a>
+          <p>Blue Elephant · Digital Design &amp; Craft · Cross-Channel Storytelling</p>
+          <p>Credited as AR Developer · Mihir Mainkar</p>
+        </div>
+        <h3>Links</h3>
+        <a href="https://web-dimension.com/our-work/britannia-1947-more-history/">Campaign case study ↗</a>
+        <a href="#britannia-1947" aria-label="Project link for Britannia 1947% More History">Project link</a>
+      </div>
+    </details>
+    <details id="nestle-lactogo">
+      <summary>
+        <b>03</b>
+        <span><strong>Nestlé LactoGo!</strong>A Lactogrow pack opened an AR game with characters, challenges and rewards.</span>
+        <small>Mobile AR / Connected packaging / Gamification<span class="award">Silver &amp; Bronze · 2024</span></small>
+      </summary>
+      <div class="case">
+        <h3>Overview</h3>
+        <p>Children scanned the Lactogrow packaging to enter LactoGo! on a phone. They could explore the game world and meet the characters in AR.</p>
+        <h3>My contribution</h3>
+        <p class="role">AR Game Developer</p>
+        <ul>
+          <li>I built the mobile game and linked character interactions to challenges so players could unlock rewards by completing tasks.</li>
+        </ul>
+        <h3>Recognition</h3>
+        <div class="recognition">
+          <a href="https://awards.marketing-interactive.com/marketing-excellence-id/2024-winners/">Marketing Excellence Awards Indonesia 2024 ↗</a>
+          <p>Silver · Excellence in Interactive Marketing / AR &amp; VR<br>Bronze · Excellence in Gaming</p>
+        </div>
+        <h3>Links</h3>
+        <a href="https://web-dimension.com/our-work/nestle-lactogo-ar-game/">Campaign case study ↗</a>
+        <a href="#nestle-lactogo" aria-label="Project link for Nestlé LactoGo!">Project link</a>
+      </div>
+    </details>
+    <details id="youtube-superfan">
+      <summary>
+        <b>04</b>
+        <span><strong>YouTube Superfan Challenge</strong>Fans earned points by completing AR challenges based on YouTube milestones.</span>
+        <small>Entertainment / Fan engagement / Mobile AR</small>
+      </summary>
+      <div class="case">
+        <h3>Overview</h3>
+        <p>Fans entered the 15th anniversary challenge through YouTube on their phones. Each task brought a moment from the platform’s history into their surroundings.</p>
+        <h3>My contribution</h3>
+        <p class="role">AR Developer</p>
+        <ul>
+          <li>I built the mobile AR component of YouTube’s Superfan Challenge.</li>
+        </ul>
+        <h3>Links</h3>
+        <a href="https://web-dimension.com/our-work/super-fan-challenge-youtube/">Campaign case study ↗</a>
+        <a href="#youtube-superfan" aria-label="Project link for YouTube Superfan Challenge">Project link</a>
+      </div>
+    </details>
+    <details id="pepsi-ydmm">
+      <summary>
+        <b>05</b>
+        <span><strong>Pepsi Yeh Dil Maange More</strong>People scanned the Pepsi logo to interact with animations on their phones.</span>
+        <small>Brand activation / Experiential advertising</small>
+      </summary>
+      <div class="case">
+        <h3>Overview</h3>
+        <p>The Pepsi logo worked on packs, adverts and digital screens. Scanning it opened an interactive version of Yeh Dil Maange More in a mobile browser.</p>
+        <h3>My contribution</h3>
+        <p class="role">AR Developer</p>
+        <ul>
+          <li>I developed the AR interaction that let people explore the campaign visuals after scanning the logo.</li>
+        </ul>
+        <h3>Technical implementation</h3>
+        <p>The browser recognised the logo as a visual marker, so the same design could launch the experience across different media without an app download.</p>
+        <h3>Links</h3>
+        <a href="https://web-dimension.com/our-work/pepsi-yeh-dil-maange-more-augmented-reality-campaign/">Campaign case study ↗</a>
+        <a href="#pepsi-ydmm" aria-label="Project link for Pepsi Yeh Dil Maange More">Project link</a>
+      </div>
+    </details>
+    <details id="manyavar-mohey">
+      <summary>
+        <b>06</b>
+        <span><strong>Manyavar &amp; Mohey Print AR</strong>Guests scanned printed wedding invitations to browse products on their phones.</span>
+        <small>Interactive print / Retail / AR commerce</small>
+      </summary>
+      <div class="case">
+        <h3>Overview</h3>
+        <p>Guests pointed their phone camera at the invitation. The browser recognised the printed design and brought the wedding celebration to life with animation.</p>
+        <h3>My contribution</h3>
+        <p class="role">AR Developer</p>
+        <ul>
+          <li>I built the AR shopping interface that let guests browse products on their phones.</li>
+        </ul>
+        <h3>Links</h3>
+        <a href="https://web-dimension.com/our-work/manyavar-mohey-print-ar-experience/">Campaign case study ↗</a>
+        <a href="#manyavar-mohey" aria-label="Project link for Manyavar &amp; Mohey Print AR">Project link</a>
+      </div>
+    </details>
+    <h2 class="other">Other work</h2>
+    <details id="tabui">
+      <summary>
+        <b>07</b><img src="assets/map.svg" alt="" width="112" height="72" loading="lazy">
+        <span><strong>Tabui</strong>Visitors explored nearby landmarks through a phone camera.</span>
+        <small>2024 · TensorFlow / OpenCV / VPS</small>
+      </summary>
+      <div class="case">
+        <h3>Overview</h3>
+        <p>Visitors could tap a landmark in their mobile browser to see a photo, distance and description.</p>
+        <h3>My contribution</h3>
+        <p class="role">Software Engineer, Computer Vision · Vinz Global</p>
+        <ul>
+          <li>I built spatial tracking with TensorFlow and OpenCV. I combined camera pose and GPS data to place points of interest in the live camera view.</li>
+        </ul>
+        <h3>Technical implementation</h3>
+        <p>I optimised the pose estimation models as separate services. In the A-Frame and TypeScript interface, a mini-map helped visitors find landmarks outside the frame.</p>
+        <h3>Results</h3>
+        <p>I reduced pose estimation latency by 60% in edge cases. Tabui had over 100,000 users across the app.</p>
+        <h3>Links</h3>
+        <a href="https://play.google.com/store/apps/details?id=com.zbservizinet.tabui&amp;hl=en_GB">Tabui on Google Play ↗</a>
+        <a href="#tabui" aria-label="Project link for Tabui">Project link</a>
+      </div>
+    </details>
+    <details id="mirai">
+      <summary>
+        <b>08</b>
+        <span><strong>MIRAI</strong>Developers could add a reusable loading screen to their WebAR projects.</span>
+        <small>8th Wall / Interface design<span class="award">Modules Challenge · 2023</span></small>
+      </summary>
+      <div class="case">
+        <h3>Overview</h3>
+        <p>MIRAI gives people a familiar screen while an 8th Wall experience loads.</p>
+        <h3>My contribution</h3>
+        <p class="role">Creator · MIRAI</p>
+        <ul>
+          <li>I adapted the 8th Wall loading screen into a module developers could reuse across projects.</li>
+        </ul>
+        <h3>Recognition</h3>
+        <div class="recognition">
+          <a href="https://info.nianticspatial.com/blog/meet-the-winners-of-the-modules-challenge">8th Wall Modules Challenge 2023 ↗</a>
+          <p>Most Scalable Modules Experience Prize</p>
+        </div>
+        <h3>Links</h3>
+        <a href="#mirai" aria-label="Project link for MIRAI">Project link</a>
       </div>
     </details>
     <details id="nbv">
       <summary>
-        <b>03</b><img src="assets/scan.svg" alt="">
-        <span><strong>Next-Best-View</strong>Choosing the next camera position for a 3D scan</span>
+        <b>09</b><img src="assets/scan.svg" alt="" width="112" height="72" loading="lazy">
+        <span><strong>Next-Best-View</strong>An AR guide showed where to position the camera next for a 3D scan.</span>
         <small>Python / Open3D / Unity</small>
       </summary>
       <div class="case">
-        <h3>Which angle reveals the most unseen surface?</h3>
-        <p>For my MSc dissertation, I evaluated candidate camera positions around an object and guided the next capture with an AR overlay. I used the Slime Mould Algorithm to search for useful viewpoints.</p>
-        <p>In one simulated soda-can test, ten views covered 92.6% of the sampled surface. That figure measures surface visibility.</p>
-        <a href="#nbv">Project link</a>
+        <h3>Overview</h3>
+        <p>My MSc dissertation explored which camera angle would reveal the most unseen surface of an object.</p>
+        <h3>My contribution</h3>
+        <p class="role">MSc researcher</p>
+        <ul>
+          <li>I evaluated candidate camera positions around the object and guided the next capture with an AR overlay.</li>
+        </ul>
+        <h3>Technical implementation</h3>
+        <p>I used the Slime Mould Algorithm to search for viewpoints that exposed previously unseen areas.</p>
+        <h3>Results</h3>
+        <p>In one simulated soda-can test, ten views covered 92.6% of the sampled surface. This measures surface visibility in that scene.</p>
+        <h3>Links</h3>
+        <a href="#nbv" aria-label="Project link for Next-Best-View">Project link</a>
       </div>
     </details>
   </section>
+  <!-- Previous About section
   <section id="about" class="split">
     <h2>About</h2>
-    <div><p>I’m Mihir Mainkar. I’ve built location-based AR at Vinz Global and virtual try-on experiences at CPH Live. At the University of Exeter, I founded the XR Society while studying for my MSc in Advanced Computer Science.</p>
-    <a href="cv.html">View my CV ↗</a></div>
+    <div><p>I’m Mihir Mainkar, a freelance creative technologist in Manchester. I work with creative teams to test ideas in Figma and code, then build experiences for print, retail, outdoor advertising and social media.</p>
+    <p>At Mercor, I write image generation briefs and evaluate how well AI models follow them. I’ve also built spatial tracking at Vinz Global and led AR installations at CPH Live.</p>
+    <p>I founded the XR Society at the University of Exeter, where I completed my MSc in Advanced Computer Science.</p>
+    <a href="cv.html">View my CV ↗</a>
+    <a href="assets/mihir-mainkar-cv.pdf" download>Download CV (PDF) ↓</a></div>
   </section>
+  -->
 </main>
 <footer id="contact" class="split">
   <h2>Contact</h2>
-  <div><a href="https://github.com/mihirm3hub">GitHub · @mihirm3hub ↗</a><a href="#top">Back to top ↑</a></div>
+  <div>
+    <a href="mailto:mainkar.mihir@gmail.com">mainkar.mihir@gmail.com</a>
+    <a href="https://www.linkedin.com/in/mihir-mainkar/">LinkedIn ↗</a>
+    <a href="https://github.com/mihirm3hub">GitHub · @mihirm3hub ↗</a>
+    <a href="#top">Back to top ↑</a>
+  </div>
 </footer>
 </body>
 </html>
