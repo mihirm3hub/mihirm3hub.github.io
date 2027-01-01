@@ -4,6 +4,8 @@ Thumbs.db
 private/
 __pycache__/
 *.zip
+
+# Local instructions, briefs and checks
+*.[Mm][Dd]
+/check.py
 /tasks/
-[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
-[Rr][Ee][Aa][Dd][Mm][Ee].[Mm][Dd]
