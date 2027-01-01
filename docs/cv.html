@@ -4,28 +4,75 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mihir Mainkar — CV</title>
+  <script src="theme.js"></script>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="assets/mm.svg">
 </head>
 <body class="cv">
-<header><a href="index.html">← Portfolio</a><button onclick="window.print()">Print / Save PDF</button></header>
+<header>
+  <a href="index.html">← Portfolio</a>
+  <a href="assets/mihir-mainkar-cv.pdf" download>Download PDF ↓</a>
+  <button onclick="window.print()">Print</button>
+</header>
 <main>
   <h1>Mihir Mainkar</h1>
-  <p>Creative Technologist &amp; Software Engineer · United Kingdom<br><a href="https://github.com/mihirm3hub">github.com/mihirm3hub</a></p>
-  <h2>Selected experience</h2>
-  <h3>Vinz Global · Software Engineer</h3>
-  <small>January – August 2024</small>
-  <p>Combined GPS and camera pose estimates to anchor outdoor AR content for Tabui. Built mobile interfaces for exploring nearby landmarks.</p>
-  <h3>CPH Live · Technical Lead</h3>
-  <small>September 2022 – December 2023</small>
-  <p>Developed facial landmark tracking for virtual try-on and delivered interactive AR campaigns with Unity and 8th Wall.</p>
+  <p class="role">Creative Technologist · Manchester, UK</p>
+  <div class="contacts">
+    <a href="mailto:mainkar.mihir@gmail.com">mainkar.mihir@gmail.com</a>
+    <a href="https://www.linkedin.com/in/mihir-mainkar/">LinkedIn</a>
+    <a href="https://github.com/mihirm3hub">github.com/mihirm3hub</a>
+  </div>
+  <p>I specialise in rapid prototyping, creative coding and immersive experiences. I use AI, computer vision, WebGL and real-time 3D to take ideas from a first sketch to a working product.</p>
+
+  <h2>Experience</h2>
+  <h3>Freelance Creative Technologist</h3>
+  <small>Project-based · Ongoing</small>
+  <p>I advise creative teams on feasibility and present working prototypes for approval. I’ve built XR campaigns for Britannia, Novo Nordisk, Pepsi, Nestlé, YouTube and California Almonds, alongside filters for Snapchat and TikTok.</p>
+
+  <h3>Mercor · Vision &amp; Engineering Expert</h3>
+  <small>Manchester, UK · January 2026 – Present</small>
+  <p>I write creative briefs for image generation and test models against targeted scenarios. I assess prompt accuracy, visual artefacts, design quality and factual errors.</p>
+
+  <h3>Vinz Global · Software Engineer, Computer Vision</h3>
+  <small>Pune, India · January – August 2024</small>
+  <p>I built spatial tracking for <a href="index.html#tabui">Tabui</a> with TensorFlow and OpenCV. Optimising the models as separate services cut pose estimation latency by 60% in edge cases.</p>
+
+  <h3>CPH Live · Software Engineer Lead</h3>
+  <small>Copenhagen, Denmark · September 2022 – December 2023</small>
+  <p>I developed AR concepts for Novo Nordisk and the Tour de France. I led five engineers and designers on Novo Nordisk installations serving over 10,000 daily users and worked with clients on ten AR deployments using SLAM.</p>
+
+  <h3>LetsCooee · Software Engineer, AI/XR</h3>
+  <small>Cambridge, UK · June 2021 – June 2022</small>
+  <p>I used MediaPipe to make Unity scenes respond to movement in under 40 ms at 90 FPS. My AI-driven 3D personalisation demos supported a £300,000 pre-seed round.</p>
+
   <h2>Selected projects</h2>
-  <p><a href="index.html#britannia">Britannia × Marvel</a> — Moved browser inference to a Web Worker to recover 60 FPS rendering in a mobile AR game.</p>
-  <p><a href="index.html#nbv">Next-Best-View</a> — Evaluated camera selection for object reconstruction using Open3D and Unity.</p>
+  <ul>
+    <li><a href="index.html#jim-jam-marvel">Britannia Jim Jam × Marvel</a> — I built the face-tracked game and moved biscuit recognition to a Web Worker, restoring rendering from 25–30 to about 60 FPS.</li>
+    <li><a href="index.html#britannia-1947">Britannia 1947% More History</a> — I built the AR journey from a pack scan to a freedom fighter’s own account. The campaign covered 250 product variants.</li>
+    <li><a href="index.html#nestle-lactogo">Nestlé LactoGo!</a> — I built a mobile AR game with challenges and rewards that players launched from Lactogrow packs.</li>
+    <li><a href="index.html#manyavar-mohey">Manyavar &amp; Mohey Print AR</a> — I built a shopping interface for printed wedding invitations.</li>
+  </ul>
+
+  <h2>Skills</h2>
+  <dl>
+    <dt>AI &amp; vision</dt><dd>TensorFlow, PyTorch, OpenCV, MediaPipe, ONNX</dd>
+    <dt>Code</dt><dd>JavaScript, Three.js, React, Node.js, TypeScript, Python, C++</dd>
+    <dt>XR &amp; 3D</dt><dd>Unity, PlayCanvas, Blender, Open3D, WebGL</dd>
+    <dt>Creative</dt><dd>Rapid prototyping, interactive storytelling, UX design, Figma</dd>
+    <dt>Generative AI</dt><dd>Prompt engineering, model evaluation, familiarity with Midjourney, Veo and Kling</dd>
+    <dt>Tools</dt><dd>AWS S3, CloudFront, Docker, Git, FastAPI, Codex</dd>
+  </dl>
+
   <h2>Education</h2>
-  <p>MSc Advanced Computer Science · University of Exeter<br>BE Information Technology · University of Mumbai</p>
-  <h2>Technical skills</h2>
-  <p>Python, TypeScript, C#, C++, OpenCV, Open3D, ONNX Runtime, Unity, PlayCanvas, WebGL</p>
+  <h3>University of Exeter · MSc Advanced Computer Science</h3>
+  <small>Exeter, UK · September 2024 – October 2025</small>
+  <p>Dissertation · <a href="index.html#nbv">Next-Best-View for 3D reconstruction</a></p>
+
+  <h2>Awards</h2>
+  <ul>
+    <li>2024 · Kyoorius Blue Elephant — <a href="index.html#britannia-1947">Britannia 1947% More History</a>, AR Developer</li>
+    <li>2023 · 8th Wall Modules Challenge, Most Scalable Modules Experience Prize — <a href="index.html#mirai">MIRAI</a></li>
+  </ul>
 </main>
 </body>
 </html>

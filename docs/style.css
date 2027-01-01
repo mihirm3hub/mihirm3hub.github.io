@@ -6,6 +6,16 @@
   --line: 1px solid #b8b8b0;
   --mono: 'Courier New', monospace;
 }
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --paper: #20201e;
+    --ink: #f7f6f0;
+    --muted: #b8b8b0;
+    --red: #ff724d;
+    --line: 1px solid #585851;
+  }
+}
 * { box-sizing: border-box }
 body {
   background: var(--paper);
@@ -24,6 +34,10 @@ header { padding: 23px 0; border-bottom: 1px solid }
 header a { text-decoration: none }
 nav { gap: clamp(15px, 3vw, 48px); font: 15px var(--mono) }
 nav a { padding: 10px 0 }
+#theme { padding: 9px; color: var(--ink); border-radius: 50% }
+#theme:hover { color: var(--red) }
+#theme svg { display: block }
+#theme[aria-pressed="false"] .sun, #theme[aria-pressed="true"] .moon { display: none }
 .brand { gap: 11px; font-size: 22px; font-weight: bold; letter-spacing: -1px }
 .hero { padding: clamp(48px, 6vw, 86px) 0 }
 small, figcaption, button, summary b {
@@ -34,10 +48,29 @@ small, figcaption, button, summary b {
 i { display: inline-block; background: #e24119; width: 9px; height: 9px; margin-right: 6px }
 h1 { font-size: clamp(36px, 5.05vw, 69px); font-weight: 500; line-height: 1.02; letter-spacing: -.063em; margin: 20px 0 24px }
 em, summary b { color: var(--red); font-style: normal }
-.hero p { max-width: 49ch; font-size: clamp(17px, 1.4vw, 20px); color: var(--muted); margin: 0 }
-figure { width: 36%; flex: none; margin: 0; text-align: center }
-figure img { width: 100%; height: auto }
+.hero p { max-width: 60ch; font-size: clamp(16px, 1.3vw, 18px); color: var(--muted); margin: 0 0 1em }
+.hero p a { text-decoration-color: var(--red) }
+.cv-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 24px; font: 15px/1.5 var(--mono) }
+.cv-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 1ch;
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+}
+.cv-links span { font-family: Arial, sans-serif }
+figure { width: 36%; flex: none; margin: 0; text-align: center; container-type: inline-size; overflow-x: clip }
+#model {
+  width: 95ch;
+  height: 57em;
+  margin: 0 calc(50% - 47.5ch) 12px;
+  font: bold 2.139cqw/1 var(--mono);
+  text-align: left;
+  user-select: none;
+}
 figcaption { font-size: 11px }
+#model.interactive { cursor: grab; touch-action: pan-y }
+#model.interactive:active { cursor: grabbing }
 h2 { margin: 0; font-size: 24px; letter-spacing: -.04em }
 .bar { border-bottom: 2px solid; padding-bottom: 10px }
 button { cursor: pointer; background: none; border: none; padding: 12px 0 12px 12px }
@@ -57,31 +90,58 @@ summary::-webkit-details-marker { display: none }
 summary::after { content: '+'; font: 28px var(--mono); color: var(--ink); text-align: center }
 [open] summary::after { content: '−'; color: var(--red) }
 summary strong { display: block; color: var(--ink); font-size: 25px; letter-spacing: -.04em }
-summary img { width: 100% }
-.case { margin: 0 0 36px 184px; max-width: 64ch }
+summary img { width: 100%; height: auto }
+summary b + span { grid-column: 2 / 4 }
+.other { padding: 36px 0 10px; border-bottom: 2px solid }
+.award { display: block; margin-top: 6px; color: var(--red) }
+.case { margin: 0 0 36px 52px; max-width: 64ch }
+summary:has(img) + .case { margin-left: 184px }
+.case h3 { font-size: 17px; margin: 22px 0 5px }
+.case h3:first-child { margin-top: 0 }
+.case p { margin: 0 0 8px }
+.role { font: 15px/1.4 var(--mono); color: var(--red) }
+.case ul { margin: 0; padding-left: 1.2em }
+.case li + li { margin-top: 7px }
+.case li::marker { color: var(--red) }
+.case video, .case img { display: block; width: 100%; height: auto; max-height: 65vh; object-fit: contain }
+.case .recognition img { width: auto; max-width: 100%; height: 60px }
+summary .award img { width: auto; max-width: 100%; height: 28px; object-fit: contain }
 h3 { margin: 0 0 6px; letter-spacing: -.025em }
 .case a, .split a { display: inline-block; margin: 8px 24px 8px 0; font: 15px var(--mono) }
 .split { display: grid; grid-template-columns: 1fr 2fr; padding: 48px 0; border-top: 1px solid }
 .split p { max-width: 60ch; margin-top: 0 }
 .cv { max-width: 760px; padding-bottom: 48px }
+.cv header { flex-wrap: wrap; gap: 4px 12px; font: 14px var(--mono) }
+.cv header button { font: inherit; padding-left: 0 }
 .cv h2 { border-top: var(--line); padding-top: 12px; margin: 24px 0 14px }
 .cv p { margin-top: 6px }
+.contacts { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 14px }
+.cv ul { margin: 0; padding-left: 1.1em }
+.cv li + li { margin-top: 6px }
+.cv dl { margin: 0 }
+.cv dt { color: var(--red); font-weight: bold }
+.cv dd { margin: 0 }
+@media (min-width: 600px), print {
+  .cv dl { display: grid; grid-template-columns: 8em 1fr; gap: 4px 12px }
+}
 @media (max-width: 900px) {
   summary { grid-template-columns: 25px 90px 1fr 26px; gap: 5px 14px }
-  summary small { grid-column: 3 }
-  summary b, summary img, summary::after { grid-row: 1 / 3 }
+  summary small { grid-column: 3; grid-row: 2 }
+  summary b + span + small { grid-column: 2 / 4 }
+  summary b, summary > img, summary::after { grid-row: 1 / 3 }
   summary::after { grid-column: 4 }
-  .case { margin-left: 0 }
+  .case, summary:has(img) + .case { margin-left: 0 }
 }
 @media (max-width: 700px) {
   header:not(.cv header) { flex-direction: column; align-items: start; gap: 12px; padding: 18px 0 6px }
-  nav { width: 100% }
+  nav { width: 100%; gap: 6px; font-size: clamp(14px, 4vw, 15px) }
   .hero { display: block; padding: 36px 0 }
   h1 { font-size: 9.1vw }
-  figure { width: min(70%, 260px); margin: 24px auto 0 }
+  figure { width: min(100%, 300px); margin: 24px auto 0 }
   summary { grid-template-columns: 20px 1fr 22px; gap: 7px 10px }
-  summary img { display: none }
-  summary small { grid-column: 2; font-size: 12px }
+  summary > img { display: none }
+  summary b + span, summary small, summary b + span + small { grid-column: 2 }
+  summary small { font-size: 12px }
   summary::after { grid-column: 3 }
   summary strong, h2 { font-size: 21px }
   .split { display: block; padding: 28px 0 }
@@ -89,7 +149,14 @@ h3 { margin: 0 0 6px; letter-spacing: -.025em }
 }
 @media print {
   header { display: none }
-  body.cv { background: white; color: black; width: 100%; font-size: 10pt; padding: 0 }
-  .cv h1 { font-size: 26pt; margin: 0 }
-  .cv h2 { font-size: 14pt; margin: 12px 0 6px }
+  body.cv { background: white; color: black; width: 100%; font: 10pt/1.28 Arial, sans-serif; padding: 0 }
+  .cv a { text-underline-offset: 1pt }
+  .cv .role { font: bold 11pt Arial, sans-serif }
+  .cv h1 { font-size: 23pt; margin: 0 }
+  .cv h2 { font-size: 13pt; margin: 9pt 0 5pt; padding-top: 4pt }
+  .cv h3 { font-size: 10pt; display: inline; margin: 0 5pt 0 0 }
+  .cv small { font: 8.5pt Arial, sans-serif }
+  .cv p, .cv .contacts { margin: 2pt 0 4pt }
+  .cv li + li { margin-top: 2pt }
+  .cv dl { row-gap: 1pt }
 }
