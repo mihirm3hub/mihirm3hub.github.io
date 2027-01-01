@@ -137,6 +137,7 @@ h3 { margin: 0 0 6px; letter-spacing: -.025em }
   nav { width: 100%; gap: 6px; font-size: clamp(14px, 4vw, 15px) }
   .hero { display: block; padding: 36px 0 }
   h1 { font-size: 9.1vw }
+  .hero h1 { font-size: 8.1vw }
   figure { width: min(100%, 300px); margin: 24px auto 0 }
   summary { grid-template-columns: 20px 1fr 22px; gap: 7px 10px }
   summary > img { display: none }
