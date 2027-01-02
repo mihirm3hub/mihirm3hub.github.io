@@ -10,12 +10,27 @@
 </head>
 <body class="cv">
 <header>
-  <a href="index.html">← Portfolio</a>
-  <a href="assets/mihir-mainkar-cv.pdf" download>Download PDF ↓</a>
-  <button onclick="window.print()">Print</button>
+  <a class="brand" href="index.html" aria-label="Mihir Mainkar home"><img width="38" height="30" alt="" src="assets/mm.svg">Mihir Mainkar</a>
+  <nav aria-label="Main">
+    <a href="index.html#work">Work</a><a href="cv.html" aria-current="page">CV ↗</a><a href="index.html#contact">Contact</a>
+    <button hidden type="button" id="theme" aria-label="Dark mode" aria-pressed="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <path class="moon" d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/>
+        <g class="sun">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+        </g>
+      </svg>
+    </button>
+  </nav>
 </header>
 <main>
-  <h1>Mihir Mainkar</h1>
+  <div class="cv-heading">
+    <h1>Mihir Mainkar</h1>
+    <div class="cv-links">
+      <a href="assets/mihir-mainkar-cv.pdf" download>Download PDF ↓</a>
+    </div>
+  </div>
   <p class="role">Creative Technologist · Manchester, UK</p>
   <div class="contacts">
     <a href="mailto:mainkar.mihir@gmail.com">mainkar.mihir@gmail.com</a>

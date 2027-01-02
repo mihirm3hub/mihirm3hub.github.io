@@ -16,7 +16,7 @@
 <header>
   <a class="brand" href="index.html" aria-label="Mihir Mainkar home"><img width="38" height="30" alt="" src="assets/mm.svg">Mihir Mainkar</a>
   <nav aria-label="Main">
-    <a href="#work">Work</a><a href="#about">About</a><a href="cv.html">CV ↗</a><a href="#contact">Contact</a>
+    <a href="#work">Work</a><a href="cv.html">CV ↗</a><a href="#contact">Contact</a>
     <button hidden type="button" id="theme" aria-label="Dark mode" aria-pressed="false">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
         <path class="moon" d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/>
@@ -109,144 +109,193 @@
     <div class="bar"><h2>Selected work</h2><button hidden id="expand">Expand all +</button></div>
     <details id="jim-jam-marvel">
       <summary>
-        <b>01</b><img src="assets/vision.svg" alt="" width="112" height="72" loading="lazy">
+        <b>01</b>
+        <img src="assets/projects/jim-jam-marvel/JimJam-1000x535-1.jpg" alt="" width="1000" height="535" loading="lazy">
         <span id="britannia"><strong>Britannia Jim Jam × Marvel</strong>Players chose a superhero and moved in front of their phone camera to dodge obstacles.</span>
         <small>WebAR / Gaming / Computer vision</small>
       </summary>
-      <div class="case">
-        <h3>Overview</h3>
-        <p>Jim Jam packs opened a game with five face-tracked superhero headpieces. Players scored points for dodging obstacles and compared scores on leaderboards.</p>
-        <h3>My contribution</h3>
-        <p class="role">AR &amp; AI Developer</p>
-        <ul>
-          <li>I built the PlayCanvas game from camera setup to scoring and replay, using supplied Figma designs and artwork.</li>
-          <li>I trained MobileNetV2 to recognise the biscuit and integrated it with ONNX Runtime Web.</li>
-          <li>I connected campaign APIs and tracked starts, completions, retries and calls to action with Google Tag Manager.</li>
-        </ul>
-        <h3>Technical implementation</h3>
-        <p>I downsampled camera frames to 224 × 224 in WebGL and ran FP16 ONNX inference in a Web Worker. I smoothed predictions and required agreement across frames so a single false positive couldn’t start play.</p>
-        <h3>Results</h3>
-        <p>In testing, rendering recovered from 25–30 FPS during inference to about 60 FPS. The classifier ran separately at 6–8 inferences per second.</p>
-        <h3>Links</h3>
-        <a href="https://web-dimension.com/our-work/britannia-jim-jam-marvel-ar-ai-experience/">Campaign case study ↗</a>
-        <a href="https://github.com/mihirm3hub/onnx-web-inference-pipeline">View inference code ↗</a>
-        <a href="#jim-jam-marvel" aria-label="Project link for Britannia Jim Jam × Marvel">Project link</a>
+      <div class="case-media">
+        <div class="case">
+          <h3>Overview</h3>
+          <p>Jim Jam packs opened a game with five face-tracked superhero headpieces. Players scored points for dodging obstacles and compared scores on leaderboards.</p>
+          <h3>My contribution</h3>
+          <p class="role">AR &amp; AI Developer</p>
+          <ul>
+            <li>I built the PlayCanvas game from camera setup to scoring and replay, using supplied Figma designs and artwork.</li>
+            <li>I trained MobileNetV2 to recognise the biscuit and integrated it with ONNX Runtime Web.</li>
+            <li>I connected campaign APIs and tracked starts, completions, retries and calls to action with Google Tag Manager.</li>
+          </ul>
+          <h3>Technical implementation</h3>
+          <p>I downsampled camera frames to 224 × 224 in WebGL and ran FP16 ONNX inference in a Web Worker. I smoothed predictions and required agreement across frames so a single false positive couldn’t start play.</p>
+          <h3>Results</h3>
+          <p>In testing, rendering recovered from 25–30 FPS during inference to about 60 FPS. The classifier ran separately at 6–8 inferences per second.</p>
+          <h3>Links</h3>
+          <a href="https://web-dimension.com/our-work/britannia-jim-jam-marvel-ar-ai-experience/">Campaign case study ↗</a>
+          <a href="https://github.com/mihirm3hub/onnx-web-inference-pipeline">View inference code ↗</a>
+          <a href="#jim-jam-marvel" aria-label="Project link for Britannia Jim Jam × Marvel">Project link</a>
+        </div>
+        <video controls muted playsinline preload="none" aria-label="Britannia Jim Jam × Marvel video"
+               poster="assets/projects/jim-jam-marvel/JimJam-1000x535-1.jpg"
+               src="assets/projects/jim-jam-marvel/JimJam-874X993.mp4"></video>
       </div>
     </details>
     <details id="britannia-1947">
       <summary>
         <b>02</b>
+        <img src="assets/projects/britannia-1947/brit1947-featured.jpg" alt="" width="1000" height="535" loading="lazy">
         <span><strong>Britannia 1947% More History</strong>People scanned a pack to hear India’s freedom fighters tell their own stories.</span>
-        <small>2023 · Connected packaging / Immersive storytelling<span class="award">Blue Elephant · 2024</span></small>
+        <small>2023 · Connected packaging / Immersive storytelling
+          <span class="award">
+            <img class="kyoorius" src="assets/awards/kyoorius.webp" width="1532" height="799" alt="" loading="lazy">
+            Blue Elephant · 2024
+          </span>
+        </small>
       </summary>
-      <div class="case">
-        <h3>Overview</h3>
-        <p>For Independence Day in 2023, Britannia turned familiar biscuit and bread packs into a way to explore India’s independence movement. Five freedom fighters narrated their memories.</p>
-        <h3>My contribution</h3>
-        <p class="role">AR Developer</p>
-        <ul>
-          <li>I built the mobile AR flow that took viewers from a pack scan to a first-hand account on their phone.</li>
-        </ul>
-        <h3>Results</h3>
-        <p>The campaign covered 250 Britannia product variants (SKUs).</p>
-        <h3>Recognition</h3>
-        <div class="recognition">
-          <a href="https://kyooriuscreative2025.awardsengine.com/?action=ows%3Aentries.details&amp;e=149598&amp;project_year=2024">Kyoorius Creative Awards 2024 ↗</a>
-          <p>Blue Elephant · Digital Design &amp; Craft · Cross-Channel Storytelling</p>
-          <p>Credited as AR Developer · Mihir Mainkar</p>
+      <div class="case-media">
+        <div class="case">
+          <h3>Overview</h3>
+          <p>For Independence Day in 2023, Britannia turned familiar biscuit and bread packs into a way to explore India’s independence movement. Five freedom fighters narrated their memories.</p>
+          <h3>My contribution</h3>
+          <p class="role">AR Developer</p>
+          <ul>
+            <li>I built the mobile AR flow that took viewers from a pack scan to a first-hand account on their phone.</li>
+          </ul>
+          <h3>Results</h3>
+          <p>The campaign covered 250 Britannia product variants (SKUs).</p>
+          <h3>Recognition</h3>
+          <div class="recognition">
+            <img class="kyoorius" src="assets/awards/kyoorius.webp" width="1532" height="799" alt="" loading="lazy">
+            <a href="https://kyooriuscreative2025.awardsengine.com/?action=ows%3Aentries.details&amp;e=149598&amp;project_year=2024">Kyoorius Creative Awards 2024 ↗</a>
+            <p>Blue Elephant · Digital Design &amp; Craft · Cross-Channel Storytelling</p>
+            <p>Credited as AR Developer · Mihir Mainkar</p>
+          </div>
+          <h3>Links</h3>
+          <a href="https://web-dimension.com/our-work/britannia-1947-more-history/">Campaign case study ↗</a>
+          <a href="#britannia-1947" aria-label="Project link for Britannia 1947% More History">Project link</a>
         </div>
-        <h3>Links</h3>
-        <a href="https://web-dimension.com/our-work/britannia-1947-more-history/">Campaign case study ↗</a>
-        <a href="#britannia-1947" aria-label="Project link for Britannia 1947% More History">Project link</a>
+        <video controls muted playsinline preload="none" aria-label="Britannia 1947% More History video"
+               poster="assets/projects/britannia-1947/brit1947-featured.jpg"
+               src="assets/projects/britannia-1947/snapgram.io_jiy4vgc9yd4l.mp4"></video>
       </div>
     </details>
     <details id="nestle-lactogo">
       <summary>
         <b>03</b>
+        <img src="assets/projects/nestle-lactogo/nestle-lactogo-featured.jpg" alt="" width="1000" height="535" loading="lazy">
         <span><strong>Nestlé LactoGo!</strong>A Lactogrow pack opened an AR game with characters, challenges and rewards.</span>
-        <small>Mobile AR / Connected packaging / Gamification<span class="award">Silver &amp; Bronze · 2024</span></small>
+        <small>Mobile AR / Connected packaging / Gamification
+          <span class="award">
+            <span class="mea-emblem"><img src="assets/awards/marketing-excellence.webp" width="1080" height="1080" alt="" loading="lazy"></span>
+            Silver &amp; Bronze · 2024
+          </span>
+        </small>
       </summary>
-      <div class="case">
-        <h3>Overview</h3>
-        <p>Children scanned the Lactogrow packaging to enter LactoGo! on a phone. They could explore the game world and meet the characters in AR.</p>
-        <h3>My contribution</h3>
-        <p class="role">AR Game Developer</p>
-        <ul>
-          <li>I built the mobile game and linked character interactions to challenges so players could unlock rewards by completing tasks.</li>
-        </ul>
-        <h3>Recognition</h3>
-        <div class="recognition">
-          <a href="https://awards.marketing-interactive.com/marketing-excellence-id/2024-winners/">Marketing Excellence Awards Indonesia 2024 ↗</a>
-          <p>Silver · Excellence in Interactive Marketing / AR &amp; VR<br>Bronze · Excellence in Gaming</p>
+      <div class="case-media">
+        <div class="case">
+          <h3>Overview</h3>
+          <p>Children scanned the Lactogrow packaging to enter LactoGo! on a phone. They could explore the game world and meet the characters in AR.</p>
+          <h3>My contribution</h3>
+          <p class="role">AR Game Developer</p>
+          <ul>
+            <li>I built the mobile game and linked character interactions to challenges so players could unlock rewards by completing tasks.</li>
+          </ul>
+          <h3>Recognition</h3>
+          <div class="recognition">
+            <span class="mea-emblem"><img src="assets/awards/marketing-excellence.webp" width="1080" height="1080" alt="" loading="lazy"></span>
+            <a href="https://awards.marketing-interactive.com/marketing-excellence-id/2024-winners/">Marketing Excellence Awards Indonesia 2024 ↗</a>
+            <p>Silver · Excellence in Interactive Marketing / AR &amp; VR<br>Bronze · Excellence in Gaming</p>
+          </div>
+          <h3>Links</h3>
+          <a href="https://web-dimension.com/our-work/nestle-lactogo-ar-game/">Campaign case study ↗</a>
+          <a href="#nestle-lactogo" aria-label="Project link for Nestlé LactoGo!">Project link</a>
         </div>
-        <h3>Links</h3>
-        <a href="https://web-dimension.com/our-work/nestle-lactogo-ar-game/">Campaign case study ↗</a>
-        <a href="#nestle-lactogo" aria-label="Project link for Nestlé LactoGo!">Project link</a>
+        <video controls muted playsinline preload="none" aria-label="Nestlé LactoGo! video"
+               poster="assets/projects/nestle-lactogo/nestle-lactogo-featured.jpg"
+               src="assets/projects/nestle-lactogo/VID-20230831-WA0003.mp4"></video>
       </div>
     </details>
     <details id="youtube-superfan">
       <summary>
         <b>04</b>
+        <img src="assets/projects/youtube-superfan/youtube-featured.jpg" alt="" width="1000" height="535" loading="lazy">
         <span><strong>YouTube Superfan Challenge</strong>Fans earned points by completing AR challenges based on YouTube milestones.</span>
         <small>Entertainment / Fan engagement / Mobile AR</small>
       </summary>
-      <div class="case">
-        <h3>Overview</h3>
-        <p>Fans entered the 15th anniversary challenge through YouTube on their phones. Each task brought a moment from the platform’s history into their surroundings.</p>
-        <h3>My contribution</h3>
-        <p class="role">AR Developer</p>
-        <ul>
-          <li>I built the mobile AR component of YouTube’s Superfan Challenge.</li>
-        </ul>
-        <h3>Links</h3>
-        <a href="https://web-dimension.com/our-work/super-fan-challenge-youtube/">Campaign case study ↗</a>
-        <a href="#youtube-superfan" aria-label="Project link for YouTube Superfan Challenge">Project link</a>
+      <div class="case-media">
+        <div class="case">
+          <h3>Overview</h3>
+          <p>Fans entered the 15th anniversary challenge through YouTube on their phones. Each task brought a moment from the platform’s history into their surroundings.</p>
+          <h3>My contribution</h3>
+          <p class="role">AR Developer</p>
+          <ul>
+            <li>I built the mobile AR component of YouTube’s Superfan Challenge.</li>
+          </ul>
+          <h3>Links</h3>
+          <a href="https://web-dimension.com/our-work/super-fan-challenge-youtube/">Campaign case study ↗</a>
+          <a href="#youtube-superfan" aria-label="Project link for YouTube Superfan Challenge">Project link</a>
+        </div>
+        <video controls muted playsinline preload="none" aria-label="YouTube Superfan Challenge video"
+               poster="assets/projects/youtube-superfan/youtube-featured.jpg"
+               src="assets/projects/youtube-superfan/snapgram.io_fvpah4k5y0th.mp4"></video>
       </div>
     </details>
     <details id="pepsi-ydmm">
       <summary>
         <b>05</b>
+        <img src="assets/projects/pepsi-ydmm/pepsi-featured.jpg" alt="" width="1000" height="535" loading="lazy">
         <span><strong>Pepsi Yeh Dil Maange More</strong>People scanned the Pepsi logo to interact with animations on their phones.</span>
         <small>Brand activation / Experiential advertising</small>
       </summary>
-      <div class="case">
-        <h3>Overview</h3>
-        <p>The Pepsi logo worked on packs, adverts and digital screens. Scanning it opened an interactive version of Yeh Dil Maange More in a mobile browser.</p>
-        <h3>My contribution</h3>
-        <p class="role">AR Developer</p>
-        <ul>
-          <li>I developed the AR interaction that let people explore the campaign visuals after scanning the logo.</li>
-        </ul>
-        <h3>Technical implementation</h3>
-        <p>The browser recognised the logo as a visual marker, so the same design could launch the experience across different media without an app download.</p>
-        <h3>Links</h3>
-        <a href="https://web-dimension.com/our-work/pepsi-yeh-dil-maange-more-augmented-reality-campaign/">Campaign case study ↗</a>
-        <a href="#pepsi-ydmm" aria-label="Project link for Pepsi Yeh Dil Maange More">Project link</a>
+      <div class="case-media">
+        <div class="case">
+          <h3>Overview</h3>
+          <p>The Pepsi logo worked on packs, adverts and digital screens. Scanning it opened an interactive version of Yeh Dil Maange More in a mobile browser.</p>
+          <h3>My contribution</h3>
+          <p class="role">AR Developer</p>
+          <ul>
+            <li>I developed the AR interaction that let people explore the campaign visuals after scanning the logo.</li>
+          </ul>
+          <h3>Technical implementation</h3>
+          <p>The browser recognised the logo as a visual marker, so the same design could launch the experience across different media without an app download.</p>
+          <h3>Links</h3>
+          <a href="https://web-dimension.com/our-work/pepsi-yeh-dil-maange-more-augmented-reality-campaign/">Campaign case study ↗</a>
+          <a href="#pepsi-ydmm" aria-label="Project link for Pepsi Yeh Dil Maange More">Project link</a>
+        </div>
+        <video controls muted playsinline preload="none" aria-label="Pepsi Yeh Dil Maange More video"
+               poster="assets/projects/pepsi-ydmm/pepsi-featured.jpg"
+               src="assets/projects/pepsi-ydmm/snapgram.io_pdtcsbgns3p1.mp4"></video>
       </div>
     </details>
     <details id="manyavar-mohey">
       <summary>
         <b>06</b>
+        <img src="assets/projects/manyavar-mohey/mohey-featured.jpg" alt="" width="1000" height="535" loading="lazy">
         <span><strong>Manyavar &amp; Mohey Print AR</strong>Guests scanned printed wedding invitations to browse products on their phones.</span>
         <small>Interactive print / Retail / AR commerce</small>
       </summary>
-      <div class="case">
-        <h3>Overview</h3>
-        <p>Guests pointed their phone camera at the invitation. The browser recognised the printed design and brought the wedding celebration to life with animation.</p>
-        <h3>My contribution</h3>
-        <p class="role">AR Developer</p>
-        <ul>
-          <li>I built the AR shopping interface that let guests browse products on their phones.</li>
-        </ul>
-        <h3>Links</h3>
-        <a href="https://web-dimension.com/our-work/manyavar-mohey-print-ar-experience/">Campaign case study ↗</a>
-        <a href="#manyavar-mohey" aria-label="Project link for Manyavar &amp; Mohey Print AR">Project link</a>
+      <div class="case-media">
+        <div class="case">
+          <h3>Overview</h3>
+          <p>Guests pointed their phone camera at the invitation. The browser recognised the printed design and brought the wedding celebration to life with animation.</p>
+          <h3>My contribution</h3>
+          <p class="role">AR Developer</p>
+          <ul>
+            <li>I built the AR shopping interface that let guests browse products on their phones.</li>
+          </ul>
+          <h3>Links</h3>
+          <a href="https://web-dimension.com/our-work/manyavar-mohey-print-ar-experience/">Campaign case study ↗</a>
+          <a href="#manyavar-mohey" aria-label="Project link for Manyavar &amp; Mohey Print AR">Project link</a>
+        </div>
+        <video controls muted playsinline preload="none" aria-label="Manyavar &amp; Mohey Print AR video"
+               poster="assets/projects/manyavar-mohey/mohey-featured.jpg"
+               src="assets/projects/manyavar-mohey/snapgram.io_ofeajw38mfdr.mp4"></video>
       </div>
     </details>
     <h2 class="other">Other work</h2>
     <details id="tabui">
       <summary>
-        <b>07</b><img src="assets/map.svg" alt="" width="112" height="72" loading="lazy">
+        <b>07</b>
+        <img src="assets/projects/tabui/tabui.webp" alt="" width="279" height="109" loading="lazy">
         <span><strong>Tabui</strong>Visitors explored nearby landmarks through a phone camera.</span>
         <small>2024 · TensorFlow / OpenCV / VPS</small>
       </summary>
@@ -270,8 +319,14 @@
     <details id="mirai">
       <summary>
         <b>08</b>
+        <img src="assets/projects/mirai/mirai.png" alt="" width="688" height="721" loading="lazy">
         <span><strong>MIRAI</strong>Developers could add a reusable loading screen to their WebAR projects.</span>
-        <small>8th Wall / Interface design<span class="award">Modules Challenge · 2023</span></small>
+        <small>8th Wall / Interface design
+          <span class="award">
+            <img src="assets/awards/8th-wall.jpg" width="619" height="323" alt="" loading="lazy">
+            Modules Challenge · 2023
+          </span>
+        </small>
       </summary>
       <div class="case">
         <h3>Overview</h3>
@@ -283,6 +338,7 @@
         </ul>
         <h3>Recognition</h3>
         <div class="recognition">
+          <img src="assets/awards/8th-wall.jpg" width="619" height="323" alt="" loading="lazy">
           <a href="https://info.nianticspatial.com/blog/meet-the-winners-of-the-modules-challenge">8th Wall Modules Challenge 2023 ↗</a>
           <p>Most Scalable Modules Experience Prize</p>
         </div>
